@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
@@ -40,9 +40,9 @@
                 <div class="form-card">
                     <h2>Registration Form</h2>
 
-                    <form class="register-form" action="#" method="post">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
+                   <form id="register-form" class="register-form" action="#" method="post" novalidate>
+    <div class="form-group">
+        <label for="name">Full Name</label>
                             <input type="text" id="name" name="name" placeholder="Enter your full name"
                                 autocomplete="name" required>
                         </div>
@@ -60,26 +60,27 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="interest">Favorite Topic</label>
-                            <select id="interest" name="interest" required>
-                                <option value="">Choose a topic...</option>
-                                <option value="web-dev">HTML &amp; CSS</option>
-                                <option value="python">Python Programming</option>
-                                <option value="books">Books &amp; Thrillers</option>
-                                <option value="travel-fashion">Travel, Food &amp; Fashion</option>
-                                <option value="content">Content Creation</option>
-                            </select>
-                        </div>
+    <label for="department">Level / Department</label>
+    <select id="department" name="department">
+        <option value="">Choose a level / department...</option>
+        <option value="100L-CS">100L - Computer Science</option>
+        <option value="200L-CS">200L - Computer Science</option>
+        <option value="300L-CS">300L - Computer Science</option>
+        <option value="400L-CS">400L - Computer Science</option>
+    </select>
+</div>
 
-                        <div class="form-group form-group-full">
-                            <label for="bio">Tell Me About Yourself</label>
-                            <textarea id="bio" name="bio" rows="4"
-                                placeholder="Share a fun fact, a book recommendation, or just say hello!"></textarea>
-                        </div>
+                       <div class="form-group form-group-full">
+    <label for="terms">
+        <input type="checkbox" id="terms" name="terms">
+        I agree to the terms and conditions
+    </label>
+</div>
 
-                        <div class="form-actions form-group-full">
-                            <button type="submit" class="btn btn-primary btn-submit">Register</button>
-                        </div>
+<p id="form-status" class="form-group-full"></p>
+<div class="form-actions form-group-full">
+    <button type="submit" class="btn btn-primary btn-submit">Register</button>
+</div>
                     </form>
                 </div>
             </div>
@@ -98,7 +99,7 @@
             </nav>
         </div>
     </footer>
-
+<script src="js/register.js"></script>
 </body>
 
 </html>
