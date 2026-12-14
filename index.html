@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -27,10 +27,11 @@
     </header>
 
     <main id="main-content">
-        <section id="hero" class="hero section">
+        <section  id="hero" class="hero section">
             <div class="container hero-content">
+                <p id="greeting" class="tagline"></p>
                 <img
-                    src="profile.jpg.jpeg"
+                    src="images/profile.jpg.jpeg"
                     alt="Portrait photo of Amina Hassan smiling"
                     class="profile-photo"
                     width="240"
@@ -63,6 +64,12 @@
                     <p>
                         Basically, I'm just a girl with many interests, plenty of curiosity and a never-ending list of things I want to experience.
                     </p>
+                    <p id="extra-about" class="hidden">
+    Right now, I'm building my skills in web development and Python, working on hands-on projects, and learning how to build interactive websites from scratch.
+</p>
+<button type="button" id="toggle-about" class="btn btn-secondary about-toggle">
+    Show more about me
+</button>
                 </div>
             </div>
         </section>
@@ -82,42 +89,20 @@
         </section>
 
         <section id="skills" class="section">
-            <div class="container">
-                <h2>Things I'm Good At (and Still Learning)</h2>
-                <ul class="skills-list">
-                    <li class="skill-pill">HTML and CSS</li>
-                    <li class="skill-pill">Python programming</li>
-                    <li class="skill-pill">Content creation</li>
-                    <li class="skill-pill">Communication and teamwork</li>
-                    <li class="skill-pill">Creative thinking</li>
-                </ul>
-            </div>
-        </section>
+    <div class="container">
+        <h2>Things I'm Good At (and Still Learning)</h2>
+        <p id="skills-count" class="tagline"></p>
+        <input type="search" id="skill-search" class="skill-search" placeholder="Filter skills...">
+        <ul id="skills-list" class="skills-list"></ul>
+    </div>
+</section>
 
-        <section id="projects" class="section">
-            <div class="container">
-                <h2>A Few Things I've Worked On</h2>
+       <section id="projects" class="section">
+    <div class="container">
+        <h2>A Few Things I've Worked On</h2>
+        <p id="projects-count" class="tagline"></p>
 
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <h3>Personal Profile Website</h3>
-                        <p>A little website about me showcasing my story, favorite interests, growing skills, and a registration page to connect.</p>
-                        <p class="project-meta"><span class="project-tag">HTML and CSS</span></p>
-                    </article>
-
-                    <article class="project-card">
-                        <h3>Mini Quiz Game</h3>
-                        <p>A simple interactive game that tests general knowledge with multiple-choice prompts and instant score feedback.</p>
-                        <p class="project-meta"><span class="project-tag">Python</span></p>
-                    </article>
-
-                    <article class="project-card">
-                        <h3>Kids in Tech</h3>
-                        <p>Helping young learners explore technology and coding through hands-on visual projects and collaborative problem-solving.</p>
-                        <p class="project-meta"><span class="project-tag">Scratch and teamwork</span></p>
-                    </article>
-                </div>
-
+        <div id="projects-grid" class="projects-grid"></div>
                 <div class="table-block">
                     <h3 class="table-heading">Project Overview</h3>
                     <div class="table-wrapper">
@@ -165,7 +150,7 @@
             </nav>
         </div>
     </footer>
-
+    <script src="js/app.js"></script>
 </body>
 </html>
 
